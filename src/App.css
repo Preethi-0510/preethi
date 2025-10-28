@@ -1,38 +1,161 @@
-.App {
+/* Container styling */
+.container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+h1 {
+  color: #2c3e50;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Form */
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+/* Input box */
+.form input {
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  width: 60%;
+  transition: all 0.3s ease;
+}
+
+.form input:focus {
+  border-color: #4b9cea;
+  box-shadow: 0 0 6px rgba(52, 152, 219, 0.3);
+}
+
+/* Buttons */
+.form button {
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #4b9cea, #2980b9);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #2980b9, #4b9cea);
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+}
+
+/* Cancel button */
+.form button[type="button"] {
+  background: linear-gradient(135deg, #95a5a6, #7f8c8d);
+}
+
+.form button[type="button"]:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #7f8c8d, #95a5a6);
+}
+
+/* Table styling */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #ddd;
+  padding: 12px 10px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.data-table th {
+  background-color: #f0f6fc;
+  color: #2c3e50;
+  font-weight: 600;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.data-table tr:nth-child(even) {
+  background-color: #f9f9f9;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.data-table tr:hover {
+  background-color: #f3faff;
+  transition: background-color 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+/* Action Buttons */
+.actions button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  transition: all 0.3s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Edit Button */
+.actions button:first-child {
+  background: linear-gradient(135deg, #f1c40f, #f39c12);
+}
+
+.actions button:first-child:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #f39c12, #f1c40f);
+  box-shadow: 0 3px 8px rgba(243, 156, 18, 0.3);
+}
+
+/* Delete Button */
+.actions button:last-child {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.actions button:last-child:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #c0392b, #e74c3c);
+  box-shadow: 0 3px 8px rgba(231, 76, 60, 0.3);
+}
+
+/* Loading text */
+.loading {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-top: 120px;
+  animation: fadeIn 1s ease-in-out;
 }
